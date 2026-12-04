@@ -1,0 +1,22 @@
+.rojo_subrrallado{
+    color: red;
+    font-weight: normal;
+    text-decoration: underline;
+}
+#azul_claro{
+    color: rgb(6, 111, 182);
+}
+.azul_oscuro_sobre_crema{
+    color: blue;
+    background-color: bisque;
+}
+.letras_amarillas_fondo_negro{
+    color: rgb(229, 255, 0);
+    background-color: black;
+}
+.negrita{
+    font-weight: bold;
+}
+.cursiva{
+    font-style: italic;
+}

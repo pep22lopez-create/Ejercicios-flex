@@ -1,0 +1,10 @@
+.bloque{
+    display: inline-flex;
+    height: 14rem;
+    width: 30%;
+    justify-content: left;
+    background-color: rgb(59, 59, 170);
+}
+.item1{
+    background-color: rgb(59, 59, 170);
+}

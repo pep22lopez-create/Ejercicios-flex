@@ -1,0 +1,12 @@
+.bloque{
+    height: 17rem;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+
+}
+.item1{
+    background-color: rgb(146, 127, 255);
+    padding: 1rem;  
+}

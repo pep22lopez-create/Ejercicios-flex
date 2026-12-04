@@ -1,0 +1,22 @@
+body{
+    color: blue;
+    background-color: #CCFFC0;
+}
+h1{
+    color: red;
+}
+h2{
+    color:brown
+}
+#palabra_verde { 
+    color: green;
+}
+#big_text{ 
+    font-size: large;
+    font-weight: bold;
+}
+#white_over_black_cusive{ 
+    font-style: italic; 
+    color: white;
+    background-color: black;
+}
